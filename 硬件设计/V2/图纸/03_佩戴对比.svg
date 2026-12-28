@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="504pt" viewBox="0 0 864 504" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-09-27T21:43:06.849259</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 504 
+L 864 504 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 260.181818 378.668325 
+C 276.113038 378.668325 291.393901 372.338785 302.658974 361.073711 
+C 313.924048 349.808638 320.253589 334.527775 320.253589 318.596555 
+C 320.253589 302.665335 313.924048 287.384472 302.658974 276.119399 
+C 291.393901 264.854325 276.113038 258.524785 260.181818 258.524785 
+C 244.250598 258.524785 228.969736 264.854325 217.704662 276.119399 
+C 206.439589 287.384472 200.110048 302.665335 200.110048 318.596555 
+C 200.110048 334.527775 206.439589 349.808638 217.704662 361.073711 
+C 228.969736 372.338785 244.250598 378.668325 260.181818 378.668325 
+z
+" clip-path="url(#p8a8282a88e)" style="fill: #d5e5d8; stroke: #526f61; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 260.181818 333.614498 
+C 264.164623 333.614498 267.984839 332.032112 270.801107 329.215844 
+C 273.617376 326.399576 275.199761 322.57936 275.199761 318.596555 
+C 275.199761 314.61375 273.617376 310.793534 270.801107 307.977266 
+C 267.984839 305.160998 264.164623 303.578612 260.181818 303.578612 
+C 256.199013 303.578612 252.378798 305.160998 249.562529 307.977266 
+C 246.746261 310.793534 245.163876 314.61375 245.163876 318.596555 
+C 245.163876 322.57936 246.746261 326.399576 249.562529 329.215844 
+C 252.378798 332.032112 256.199013 333.614498 260.181818 333.614498 
+z
+" clip-path="url(#p8a8282a88e)" style="fill: #ffffff; stroke: #526f61; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 132.028708 422.720957 
+L 172.076555 166.414737 
+L 220.133971 134.376459 
+L 260.181818 122.362105 
+L 300.229665 134.376459 
+L 348.287081 166.414737 
+L 388.334928 422.720957 
+" clip-path="url(#p8a8282a88e)" style="fill: none; stroke: #c5b3a3; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 200.110048 90.323828 
+L 260.181818 254.52 
+L 320.253589 90.323828 
+" clip-path="url(#p8a8282a88e)" style="fill: none; stroke: #6d7673; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei'" transform="translate(200.181818 399.803478)">记录摆幅、倾斜、脱离皮肤</text>
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei'" transform="translate(205.181818 410.706603)">挂绳不自动保证持续贴肤</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei'; text-anchor: middle" x="260.181818" y="68.304689" transform="rotate(-0 260.181818 68.304689)">A · 普通挂绳：验证实际晃动</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_4">
+    <path d="M 625.418182 378.668325 
+C 641.349402 378.668325 656.630264 372.338785 667.895338 361.073711 
+C 679.160411 349.808638 685.489952 334.527775 685.489952 318.596555 
+C 685.489952 302.665335 679.160411 287.384472 667.895338 276.119399 
+C 656.630264 264.854325 641.349402 258.524785 625.418182 258.524785 
+C 609.486962 258.524785 594.206099 264.854325 582.941026 276.119399 
+C 571.675952 287.384472 565.346411 302.665335 565.346411 318.596555 
+C 565.346411 334.527775 571.675952 349.808638 582.941026 361.073711 
+C 594.206099 372.338785 609.486962 378.668325 625.418182 378.668325 
+z
+" clip-path="url(#p067308e636)" style="fill: #d5e5d8; stroke: #526f61; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 625.418182 333.614498 
+C 629.400987 333.614498 633.221202 332.032112 636.037471 329.215844 
+C 638.853739 326.399576 640.436124 322.57936 640.436124 318.596555 
+C 640.436124 314.61375 638.853739 310.793534 636.037471 307.977266 
+C 633.221202 305.160998 629.400987 303.578612 625.418182 303.578612 
+C 621.435377 303.578612 617.615161 305.160998 614.798893 307.977266 
+C 611.982624 310.793534 610.400239 314.61375 610.400239 318.596555 
+C 610.400239 322.57936 611.982624 326.399576 614.798893 329.215844 
+C 617.615161 332.032112 621.435377 333.614498 625.418182 333.614498 
+z
+" clip-path="url(#p067308e636)" style="fill: #ffffff; stroke: #526f61; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 497.265072 422.720957 
+L 537.312919 166.414737 
+L 585.370335 134.376459 
+L 625.418182 122.362105 
+L 665.466029 134.376459 
+L 713.523445 166.414737 
+L 753.571292 422.720957 
+" clip-path="url(#p067308e636)" style="fill: none; stroke: #c5b3a3; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 565.346411 90.323828 
+L 625.418182 254.52 
+L 685.489952 90.323828 
+" clip-path="url(#p067308e636)" style="fill: none; stroke: #6d7673; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 497.265072 318.596555 
+L 753.571292 318.596555 
+" clip-path="url(#p067308e636)" style="fill: none; stroke: #ba8a58; stroke-opacity: 0.5; stroke-width: 8; stroke-linecap: square"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei'" transform="translate(568.282244 399.725353)">可拆软胸带/临时固定附件</text>
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei'" transform="translate(535.418182 410.706603)">仅作研发对照，压力和皮肤适应性待评估</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei'; text-anchor: middle" x="625.418182" y="68.304689" transform="rotate(-0 625.418182 68.304689)">B · 临时加强固定：测量对照</text>
+   </g>
+  </g>
+  <g id="text_5">
+   <text style="font-size: 16px; font-family: 'Microsoft YaHei'; text-anchor: middle" x="432" y="23.635" transform="rotate(-0 432 23.635)">相同佩戴位置、相同记录流程；比较误差与有效数据覆盖</text>
+  </g>
+  <g id="text_6">
+   <text style="font-size: 10px; font-family: 'Microsoft YaHei'; text-anchor: start" x="60.48" y="481.32" transform="rotate(-0 60.48 481.32)">示意图不是人体尺寸图；挂绳连接、固定附件强度和释放方式尚未定型。不能以 B 的结果代替 A 的产品性能。</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8a8282a88e">
+   <rect x="108" y="74.304689" width="304.363636" height="360.430622"/>
+  </clipPath>
+  <clipPath id="p067308e636">
+   <rect x="473.236364" y="74.304689" width="304.363636" height="360.430622"/>
+  </clipPath>
+ </defs>
+</svg>

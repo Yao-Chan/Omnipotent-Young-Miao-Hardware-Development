@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="504pt" viewBox="0 0 864 504" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-09-27T21:43:06.612921</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 504 
+L 864 504 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 117.3 398.67 
+L 768.3 398.67 
+L 768.3 380.07 
+L 117.3 380.07 
+z
+" clip-path="url(#pddd4fdbe9e)" style="fill: #efd2b7"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 163.8 361.47 
+L 177.75 361.47 
+L 177.75 212.67 
+L 163.8 212.67 
+z
+" clip-path="url(#pddd4fdbe9e)" style="fill: #b9cdc2; stroke: #466657; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 707.85 361.47 
+L 721.8 361.47 
+L 721.8 212.67 
+L 707.85 212.67 
+z
+" clip-path="url(#pddd4fdbe9e)" style="fill: #b9cdc2; stroke: #466657; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 357.24 361.47 
+L 373.05 361.47 
+L 373.05 212.67 
+L 357.24 212.67 
+z
+" clip-path="url(#pddd4fdbe9e)" style="fill: #b9cdc2; stroke: #466657; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 512.55 361.47 
+L 528.36 361.47 
+L 528.36 212.67 
+L 512.55 212.67 
+z
+" clip-path="url(#pddd4fdbe9e)" style="fill: #b9cdc2; stroke: #466657; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 177.75 226.62 
+L 357.24 226.62 
+L 357.24 212.67 
+L 177.75 212.67 
+z
+" clip-path="url(#pddd4fdbe9e)" style="fill: #b9cdc2; stroke: #466657; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 528.36 226.62 
+L 707.85 226.62 
+L 707.85 212.67 
+L 528.36 212.67 
+z
+" clip-path="url(#pddd4fdbe9e)" style="fill: #b9cdc2; stroke: #466657; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 180.54 361.47 
+L 354.45 361.47 
+L 354.45 350.31 
+L 180.54 350.31 
+z
+" clip-path="url(#pddd4fdbe9e)" style="fill: #baddeb; stroke: #527785; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 531.15 361.47 
+L 705.06 361.47 
+L 705.06 350.31 
+L 531.15 350.31 
+z
+" clip-path="url(#pddd4fdbe9e)" style="fill: #baddeb; stroke: #527785; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 191.7 287.07 
+L 345.15 287.07 
+L 345.15 277.77 
+L 191.7 277.77 
+z
+" clip-path="url(#pddd4fdbe9e)" style="fill: #578b65; stroke: #375c43; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 540.45 287.07 
+L 693.9 287.07 
+L 693.9 277.77 
+L 540.45 277.77 
+z
+" clip-path="url(#pddd4fdbe9e)" style="fill: #578b65; stroke: #375c43; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 210.3 336.36 
+L 340.5 336.36 
+L 340.5 317.76 
+L 210.3 317.76 
+z
+" clip-path="url(#pddd4fdbe9e)" style="fill: #e7a84a; stroke: #6e5834; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 554.4 350.31 
+L 666 350.31 
+L 666 317.76 
+L 554.4 317.76 
+z
+" clip-path="url(#pddd4fdbe9e)" style="fill: #75bca5; stroke: #426b5d; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei'; text-anchor: start" x="731.1" y="392.256035" transform="rotate(-0 731.1 392.256035)">皮肤</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9px; font-family: 'Microsoft YaHei'; text-anchor: middle" x="275.4" y="327.06" transform="rotate(-0 275.4 327.06)">雷达占位</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9px; font-family: 'Microsoft YaHei'; text-anchor: middle" x="610.2" y="332.64" transform="rotate(-0 610.2 332.64)">PPG 占位</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 275.4 338.35782 
+Q 275.4 355.886801 275.4 371.179715 
+" style="fill: none; stroke: #a66e22; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 277.4 367.179715 
+L 275.4 371.179715 
+L 273.4 367.179715 
+" style="fill: none; stroke: #a66e22; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei'; text-anchor: start" x="201" y="417.27" transform="rotate(-0 201 417.27)">雷达朝身体；天线后方/电源路径按参考设计布置</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 199.978344 172.702547 
+Q 205.082867 263.296983 210.124495 352.775155 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+    <path d="M 211.896305 348.668978 
+L 210.124495 352.775155 
+L 207.90264 348.894001 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei'; text-anchor: start" x="135.9" y="166.17" transform="rotate(-0 135.9 166.17)">背面模板 1.2，透波材料另测</text>
+   </g>
+   <g id="patch_17">
+    <path d="M 505.107722 134.985703 
+Q 570.933177 207.959336 636.009769 280.102785 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+    <path d="M 634.815635 275.793024 
+L 636.009769 280.102785 
+L 631.84548 278.472236 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei'; text-anchor: start" x="433.5" y="128.97" transform="rotate(-0 433.5 128.97)">主板 1.0；支撑及连接器待定</text>
+   </g>
+   <g id="patch_18">
+    <path d="M 597.414122 188.252859 
+Q 658.625807 200.268807 718.740395 212.069395 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+    <path d="M 715.200556 209.336349 
+L 718.740395 212.069395 
+L 714.430055 213.261438 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei'; text-anchor: start" x="535.8" y="184.77" transform="rotate(-0 535.8 184.77)">厚度 16 暂定</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 18px; font-family: 'Microsoft YaHei'; text-anchor: middle" x="442.8" y="67.17" transform="rotate(-0 442.8 67.17)">BREEHO V2-R0 · X–Z 剖面与可调间隙</text>
+   </g>
+  </g>
+  <g id="text_9">
+   <text style="font-size: 10px; font-family: 'Microsoft YaHei'" transform="translate(69.12 465.269063)">单位 mm。天线到皮肤距离 = 器件内部偏置 + 安装空气间隙 + 透波盖厚度 + 实际贴合间隙。</text>
+   <text style="font-size: 10px; font-family: 'Microsoft YaHei'" transform="translate(69.12 476.28)">0.5 / 1.5 / 3.0 是安装垫片厚度，不是已确认的天线到皮肤距离。剖面为方案示意，不含未定密封槽和螺钉。</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pddd4fdbe9e">
+   <rect x="108" y="73.17" width="669.6" height="362.7"/>
+  </clipPath>
+ </defs>
+</svg>

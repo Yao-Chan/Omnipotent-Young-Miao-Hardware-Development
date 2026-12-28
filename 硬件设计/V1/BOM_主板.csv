@@ -1,0 +1,24 @@
+﻿序号,位号,规格,制造商料号,封装,单板数量,厂家,说明,数据手册
+1,U1,ESP32-C3-MINI-1-N4X,ESP32-C3-MINI-1-N4X,ESP32-C3-MINI-1,1,Espressif,"BLE MCU, Wi-Fi disabled in prototype",https://documentation.espressif.com/esp32-c3-mini-1_datasheet_en.pdf
+2,"R1, R2, R3, R4, R13, R14",10k,RC0603FR-0710KL,R_0603_1608Metric,6,Yageo,"1%,0603",
+3,C1,1uF,GRM188R71C105KA12D,C_0603_1608Metric,1,Murata,X7R; check DC bias effective capacitance,
+4,"C2, C5, C6, C7, C11, C12, C13",10uF,GRM21BR71A106KE51L,C_0805_2012Metric,7,Murata,X7R; check DC bias effective capacitance,
+5,"C3, C4, C8, C9, C10, C14",100nF,GRM188R71H104KA93D,C_0603_1608Metric,6,Murata,X7R; check DC bias effective capacitance,
+6,"R5, R6",4.7k,RC0603FR-074K7L,R_0603_1608Metric,2,Yageo,"1%,0603",
+7,"R7, R8",33,RC0603FR-0733RL,R_0603_1608Metric,2,Yageo,"1%,0603",
+8,"R9, R10, R16",1k,RC0603FR-071KL,R_0603_1608Metric,3,Yageo,"1%,0603",
+9,SW1,KMR221GLFS,KMR221GLFS,SW_Push_1P1T-SH_NO_CK_KMR2xxG,1,C&K,"User button, external sealing boot required",https://www.ckswitches.com/media/1479/kmr2.pdf
+10,D1,GREEN,LTST-C190KGKT,LED_0603_1608Metric,1,Lite-On,Status LED,
+11,U2,TPS63001DRCR,TPS63001DRCR,Texas_DRC0010J,1,Texas Instruments,3.3V buck-boost,https://www.ti.com/lit/ds/symlink/tps63001.pdf
+12,L1,2.2uH,SRN4018-2R2M,L_Bourns-SRN4018,1,Bourns,"Check Isat >= 2A, low DCR",https://www.bourns.com/docs/product-datasheets/srn4018.pdf
+13,R11,100,RC0603FR-07100RL,R_0603_1608Metric,1,Yageo,"1%,0603",
+14,U3,LIS2DW12TR,LIS2DW12TR,LGA-12_2x2mm_P0.5mm,1,STMicroelectronics,"3-axis accelerometer, address 0x19",https://www.st.com/resource/en/datasheet/lis2dw12.pdf
+15,J1,PPG_6P,SM06B-SRSS-TB(LF)(SN),JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal,1,JST,MAX30102 module harness; verify module 3.3V compatibility,
+16,J2,MIC_6P,SM06B-SRSS-TB(LF)(SN),JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal,1,JST,"INMP441 module: L/R to GND, CHIPEN high",
+17,"R12, R15, R18",100k,RC0603FR-07100KL,R_0603_1608Metric,3,Yageo,"1%,0603",
+18,J3,BATTERY_1S,SM02B-SRSS-TB(LF)(SN),JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal,1,JST,Protected 1S LiPo ONLY; pin1 positive,
+19,U4,MCP73831T-2ACI/OT,MCP73831T-2ACI/OT,SOT-23-5,1,Microchip,"4.2V charger, 100mA nominal; no battery NTC input",https://www.microchip.com/en-us/product/MCP73831
+20,Q1,AO3401A,AO3401A,SOT-23,1,Alpha & Omega,PMOS load sharing: source=VSYS drain=VBAT,
+21,D2,SS14,SS14,D_SOD-123,1,Diodes Incorporated,Schottky VBUS -> VSYS; 1=cathode,
+22,D3,RED,LTST-C190KRKT,LED_0603_1608Metric,1,Lite-On,Charging indicator,
+23,R17,220k,RC0603FR-07220KL,R_0603_1608Metric,1,Yageo,"1%,0603",

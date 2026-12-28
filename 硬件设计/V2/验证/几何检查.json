@@ -1,0 +1,155 @@
+{
+  "stl": [
+    {
+      "file": "壳体_尺寸试配_非防水.stl",
+      "triangles": 3072,
+      "bounds_mm": [
+        [
+          -30.0,
+          -30.0,
+          0.0
+        ],
+        [
+          30.0,
+          30.0,
+          16.0
+        ]
+      ],
+      "edge_manifold": true,
+      "signed_volume_mm3": 9264.960599103948,
+      "binary_reimport": true
+    },
+    {
+      "file": "背盖空白模板_需加工.stl",
+      "triangles": 1536,
+      "bounds_mm": [
+        [
+          -28.2,
+          -28.2,
+          0.0
+        ],
+        [
+          28.2,
+          28.2,
+          1.2
+        ]
+      ],
+      "edge_manifold": true,
+      "signed_volume_mm3": 2657.27533806996,
+      "binary_reimport": true
+    },
+    {
+      "file": "雷达安装间隙环_0.5mm.stl",
+      "triangles": 1536,
+      "bounds_mm": [
+        [
+          -9.0,
+          -9.0,
+          0.0
+        ],
+        [
+          9.0,
+          9.0,
+          0.5
+        ]
+      ],
+      "edge_manifold": true,
+      "signed_volume_mm3": 70.67321889503647,
+      "binary_reimport": true
+    },
+    {
+      "file": "雷达安装间隙环_1.5mm.stl",
+      "triangles": 1536,
+      "bounds_mm": [
+        [
+          -9.0,
+          -9.0,
+          0.0
+        ],
+        [
+          9.0,
+          9.0,
+          1.5
+        ]
+      ],
+      "edge_manifold": true,
+      "signed_volume_mm3": 212.01965668510937,
+      "binary_reimport": true
+    },
+    {
+      "file": "雷达安装间隙环_3.0mm.stl",
+      "triangles": 1536,
+      "bounds_mm": [
+        [
+          -9.0,
+          -9.0,
+          0.0
+        ],
+        [
+          9.0,
+          9.0,
+          3.0
+        ]
+      ],
+      "edge_manifold": true,
+      "signed_volume_mm3": 424.03931337021874,
+      "binary_reimport": true
+    }
+  ],
+  "layout_envelopes": [
+    {
+      "region": "雷达 14×14 预留",
+      "face": "rear",
+      "outer_clearance_mm": 1.0384900285056595,
+      "inner_clearance_mm": 0.5
+    },
+    {
+      "region": "PPG 12×14 预留",
+      "face": "rear",
+      "outer_clearance_mm": 2.0,
+      "inner_clearance_mm": 1.5
+    },
+    {
+      "region": "呼吸音 12×8 预留",
+      "face": "rear",
+      "outer_clearance_mm": 3.2302713519905737,
+      "inner_clearance_mm": 4.5
+    },
+    {
+      "region": "BLE 天线 14×8 待核",
+      "face": "front",
+      "outer_clearance_mm": 1.0384900285056595,
+      "inner_clearance_mm": 6.5
+    },
+    {
+      "region": "主控 / IMU 12×8 待核",
+      "face": "front",
+      "outer_clearance_mm": 1.5049024320360758,
+      "inner_clearance_mm": 0.9017542509913792
+    },
+    {
+      "region": "电源 / 转换 12×8 待核",
+      "face": "front",
+      "outer_clearance_mm": 1.5049024320360758,
+      "inner_clearance_mm": 0.9017542509913792
+    },
+    {
+      "region": "电池体积占位 12×8×4 非实物",
+      "face": "front",
+      "outer_clearance_mm": 0.1299423149111938,
+      "inner_clearance_mm": 2.5384048104052983
+    },
+    {
+      "region": "按键预留 6×6",
+      "face": "front",
+      "outer_clearance_mm": 0.37294608861130385,
+      "inner_clearance_mm": 7.8575597506858195
+    }
+  ],
+  "limitations": [
+    "No circuit, footprints, routing, electrical DRC or RF keepout certification",
+    "STL closed-manifold check is not waterproof validation",
+    "No physical fit test; rear cover is a blank template",
+    "PCB mounting bosses and cord attachment are not modeled"
+  ]
+}
